@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"path": "../js-l12-practice-exercise-01-main"
+		},
+		{
+			"path": "."
+		}
+	],
+  "settings": {
+    "liveServer.settings.multiRootWorkspaceName": "js-l12-practice-exercise-randomGenerator"
+  }
+}
